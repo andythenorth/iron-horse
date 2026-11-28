@@ -3,6 +3,28 @@ Changelog: Iron Horse
 
 
 --------------
+4.37.0 Release
+--------------
+
+
+Not savegame compatible with Iron Horse releases before 4.33.0.
+
+
+*Changes*
+
+- improved appearance of Iron Horse railtypes
+- improved single unit sprites for double deck automobile cars
+- adjusted order of single-colour wagon liveries
+- removed black livery from some wagons, to reduce vehicle count and shorten vehicle lists
+
+
+*Fixes*
+
+- hide variants of mail vans in simplified mode
+- hide variants of solvent tankers, pressure tankers and caustic tankers in simplified mode
+
+
+--------------
 4.36.0 Release
 --------------
 
@@ -51,6 +73,7 @@ Not savegame compatible with Iron Horse releases before 4.33.0.
     - added additional Acid Tank Car type and adjusted existing Acid Tankers
 - added randomised Food Product Hoppers
 - added tail lights for Snowplough
+
 
 *Fixes*
 
